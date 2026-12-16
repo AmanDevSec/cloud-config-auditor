@@ -1,0 +1,5 @@
+{
+  "buckets": [{"name":"demo-storage","public_access_blocked":false,"encryption_enabled":true}],
+  "users": [{"name":"demo-user","mfa_enabled":false}],
+  "security_groups": [{"name":"demo-admin","ingress":[{"cidr":"0.0.0.0/0","port":22}]}]
+}
